@@ -9,3 +9,9 @@ h3{
 p {
     color: rgb(32, 245, 9);
 }
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
